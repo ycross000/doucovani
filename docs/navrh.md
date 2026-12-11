@@ -1,0 +1,1 @@
+Obsah uvedený v prvotním návrhu je orientační. Konkrétní nabídka předmětů, možnosti doučování a informace o doučovatelích budou upřesněny při realizaci druhého výstupu.
